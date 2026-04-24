@@ -1,0 +1,30 @@
+{
+  "colorPalette": "electric-blue",
+  "glassSurfaces": false,
+  "entries": [
+    {
+      "id": "20260423-221959-yy6r",
+      "title": "Nico Da Illustrious, Riko Riandi",
+      "commanders": [
+        "Nico Da Illustrious",
+        "Riko Riandi"
+      ],
+      "dateStart": "2026-04-24T02:19:59.000Z",
+      "dateEnd": "2026-04-24T04:33:29.000Z",
+      "dateLabel": "4/23/2026, 10:19:59 PM - 4/24/2026, 12:33:29 AM",
+      "url": "https://jaharswmg.github.io/WvW/?report=20260423-221959-yy6r",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 46,
+        "avgEnemySize": 27
+      }
+    }
+  ]
+}
