@@ -3,6 +3,29 @@
   "glassSurfaces": false,
   "entries": [
     {
+      "id": "20260427-222106-jwwl",
+      "title": "Nico Da Illustrious",
+      "commanders": [
+        "Nico Da Illustrious"
+      ],
+      "dateStart": "2026-04-28T02:21:06.000Z",
+      "dateEnd": "2026-04-28T03:12:02.000Z",
+      "dateLabel": "4/27/2026, 10:21:06 PM - 4/27/2026, 11:12:02 PM",
+      "url": "https://JaharSWMG.github.io/WvW/?report=20260427-222106-jwwl",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 42,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20260425-023229-69j9",
       "title": "Nico Da Illustrious",
       "commanders": [
