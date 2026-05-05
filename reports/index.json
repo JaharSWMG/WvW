@@ -1,7 +1,36 @@
 {
   "colorPalette": "electric-blue",
   "glassSurfaces": false,
+  "glassmorphic": false,
   "entries": [
+    {
+      "id": "20260504-223739-8x1f",
+      "title": "Nico Da Illustrious",
+      "commanders": [
+        "Nico Da Illustrious"
+      ],
+      "dateStart": "2026-05-05T02:37:39.000Z",
+      "dateEnd": "2026-05-05T04:58:08.000Z",
+      "dateLabel": "5/4/2026, 10:37:39 PM - 5/5/2026, 12:58:08 AM",
+      "url": "https://JaharSWMG.github.io/WvW/?report=20260504-223739-8x1f",
+      "summary": {
+        "borderlandsPct": 0.5,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 19,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 19,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 41,
+        "avgEnemySize": 39
+      }
+    },
     {
       "id": "20260427-222106-jwwl",
       "title": "Nico Da Illustrious",
